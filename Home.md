@@ -6,5 +6,24 @@ Welcome to the topstepx wiki!
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/e64c03de-7827-4b09-a3c5-e81a057399be)
 3. Once the file is loaded you should see sections like the following
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/331c03ff-8ec7-4340-9554-15bc18c8603b)
+4. You may use your keyboard to execute any of the mapped shortcut
 
+# StreamDeck
+1. StreamDeck profile for TopStepX Hotkeys can be downloaded from here:
+
+# Current Mappings
+## Order Buttons
+* Buy
+* Sell
+* Join Bid
+* Join Ask
+* Close
+* Reverse
+* Cancel Orders
+* Flatten All
+* Cancel All
+## Set Quantity 
+* Hotkeys for setting the value of the quantity box to 1,2,3,4,5,10,15
+## Buy/Sell Quantity
+* Hotkeys for buy/sell of 1,2,3,4,5,10,15
 
