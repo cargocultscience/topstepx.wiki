@@ -27,3 +27,12 @@ Welcome to the topstepx wiki!
 ## Buy/Sell Quantity
 * Hotkeys for buy/sell of 1,2,3,4,5,10,15
 
+## Future Hotkeys
+My JavaScript skills are basic so more research is needed, but I would like to implement the following
+* Change futures contract
+* +/- scroll on futures contract
+* Change account
+* +/- scroll on account
+
+
+
