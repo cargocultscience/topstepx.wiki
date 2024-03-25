@@ -10,7 +10,7 @@ Welcome to the topstepx wiki!
 
 # StreamDeck
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/73a6be6b-f71f-46b9-acb8-de41312fe9c5)
-1. StreamDeck profile for TopStepX Hotkeys can be downloaded from here:
+1. StreamDeck profile for TopStepX Hotkeys can be downloaded here [TopStepX.Cargocult.streamDeckProfile](https://github.com/cargocultscience/topstepx/raw/main/hotkeys/TopStepX.Cargocult.streamDeckProfile)
 
 
 # Current Mappings
