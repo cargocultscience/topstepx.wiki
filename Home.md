@@ -22,9 +22,14 @@ Welcome to the topstepx wiki!
 * Cancel Orders
 * Flatten All
 * Cancel All
+
 ## Set Quantity 
 * Hotkeys for setting the value of the quantity box to 1,2,3,4,5,10,15
-## Buy/Sell Quantity
+
+## Market Buy/Sell Quantity
+* Hotkeys for buy/sell of 1,2,3,4,5,10,15
+
+## Join Passive Side of Book At Fixed Quantity
 * Hotkeys for buy/sell of 1,2,3,4,5,10,15
 
 ## Future Hotkeys
