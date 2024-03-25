@@ -9,7 +9,9 @@ Welcome to the topstepx wiki!
 4. You may use your keyboard to execute any of the mapped shortcut
 
 # StreamDeck
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/73a6be6b-f71f-46b9-acb8-de41312fe9c5)
 1. StreamDeck profile for TopStepX Hotkeys can be downloaded from here:
+
 
 # Current Mappings
 ## Order Buttons
