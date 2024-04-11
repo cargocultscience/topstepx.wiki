@@ -36,9 +36,12 @@ Hotkey support is currently implemented using a Chrome extension called AutoCont
 ## Join Passive Side of Book At Fixed Quantity
 * Hotkeys for buy/sell of 1,2,3,4,5,10,15
 
+## Change contract
+* Generic function added to switch to any symbol 
+* es, nq, gc, cl, ym, nkd, rty, si, mnq, mes explicitly mapped to numpad 1-9
+
 ## Future Hotkeys
 My JavaScript skills are basic so more research is needed, but I would like to implement the following
-* Change futures contract
 * +/- scroll on futures contract
 * Change account
 * +/- scroll on account
