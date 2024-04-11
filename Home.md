@@ -40,6 +40,18 @@ Hotkey support is currently implemented using a Chrome extension called AutoCont
 * Generic function added to switch to any symbol 
 * es, nq, gc, cl, ym, nkd, rty, si, mnq, mes explicitly mapped to numpad 1-9
 
+## Change account 
+* Under the auto control config, go to this seciton
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/ef8a48d9-4258-4bd2-aeff-3b33690a7cab)
+* Click on the edit script dialog
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/2da055b0-3f56-437f-b078-daa2756f7ca8)
+* Change the numbers shown to match some amount of your account number.  The script will use the first account that contains the sequence of characters you provide so it must be unique to your accounts but does not need to be the full account.
+* If you want to add a new account mapping copy paste one of these scripts into a new ACS script
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/0bd696b6-c6ee-4d7e-ae2b-b1d5bf85c531)
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/0e487f2d-1552-4c7b-b73c-a47768f56d22)
+* Be sure to give you new script a name - I suggest putting the same account fragment in the name for your sanity
+
+
 ## Future Hotkeys
 My JavaScript skills are basic so more research is needed, but I would like to implement the following
 * +/- scroll on futures contract
