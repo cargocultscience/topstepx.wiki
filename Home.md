@@ -41,25 +41,21 @@ Hotkey support is currently implemented using a Chrome extension called AutoCont
 * es, nq, gc, cl, ym, nkd, rty, si, mnq, mes explicitly mapped to numpad 1-9
 
 ## Change account 
-* Account changing works by matching any part of a string ACCOUNTFEB123 will match on '123'.  Therefore you just need to make sure that the strings you use to reference accounts are unique.   I typically will use the last 5 digits of the account number.
-* Configuration is a bit different.  Since everyone's account numbers will be different we will allow for a small config file to live on the users machine that is referenced by the hotkey system.  
+* Account changing works by matching any part of a string (eg 'ACCOUNTFEB123' will match on '123').  Therefore make sure that the strings you use to reference accounts are unique relative to your set of account names.   I typically will use the last 5 digits of the account number.
+
+Since everyone's account numbers will be different, and we wish to allow updates to the hotkey code to not wipe out peoples account data, we will allow for a small config file to live on the user's machine that is referenced by the hotkey system.  
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/c2d867be-a37e-460d-ac1a-19e67c481bd0)
 
-By default this file is expected to be at C:\topstepx\hotkey-configs.js.  I suggest you put your file here to make hotkey updates easier in the future.
+By default this file is expected to be at C:\topstepx\hotkey-configs.js.  I suggest you put your file here to make hotkey updates easier in the future.  If you choose a different location that is ok but you will need to repoint to the new location when you take up a new AutoControl file (eg when a new feature is added)
 
 The format of the account switching config is relatively simple
 ```
 hotkey_accounts = ['practice', '12345']
 ```
-The order in which the accounts appears in the above will determine which account maps to which hotkey.  In the example above 
+The order in which the accounts appears in the above will determine which account maps to which hotkey.  
 The way that this will work is that up to 20 (more can be added if needed) accounts are mapped to hotkeys:
 * ctrl + numpad1...numpad0 for accounts 1-10
 * ctrl + shift + numpad1..numpad0 for accounts 11-20
 
-So for the example above 'practice' appears in position 1, the first account that matches 'practice' will be switched to when ctrl+numpad1 is pressed.
+For the example above 'practice' appears in position 1, the first account that matches 'practice' will be switched to when ctrl+numpad1 is pressed.
 Similarly, '12345' appears in position 2 and therefore the first account that matches '12345' will be selected when ctrl+numpad2 is pressed.
-
-
-
-
-
