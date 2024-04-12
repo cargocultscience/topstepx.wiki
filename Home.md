@@ -14,9 +14,7 @@ Hotkey support is currently implemented using a Chrome extension called AutoCont
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/73a6be6b-f71f-46b9-acb8-de41312fe9c5)
 1. StreamDeck profile for TopStepX Hotkeys can be downloaded here [TopStepX.Cargocult.streamDeckProfile](https://github.com/cargocultscience/topstepx/raw/main/hotkeys/TopStepX.Cargocult.streamDeckProfile)
 
-
-# Current Mappings
-## Order Buttons
+# Order Buttons
 * Buy
 * Sell
 * Join Bid
@@ -27,21 +25,21 @@ Hotkey support is currently implemented using a Chrome extension called AutoCont
 * Flatten All
 * Cancel All
 
-## Set Quantity 
+# Set Quantity 
 * Hotkeys for setting the value of the quantity box to 1,2,3,4,5,10,15
 
-## Market Buy/Sell Quantity
+# Market Buy/Sell Quantity
 * Hotkeys for buy/sell of 1,2,3,4,5,10,15
 
-## Join Passive Side of Book At Fixed Quantity
+# Join Passive Side of Book At Fixed Quantity
 * Hotkeys for buy/sell of 1,2,3,4,5,10,15
 
-## Change contract
+# Change contract
 * Generic function added to switch to any symbol 
 * es, nq, gc, cl, ym, nkd, rty, si, mnq, mes explicitly mapped to numpad 1-9
 
-## Change account 
-* Account changing works by matching any part of a string (eg 'ACCOUNTFEB123' will match on '123').  Therefore make sure that the strings you use to reference accounts are unique relative to your set of account names.   I typically will use the last 5 digits of the account number.
+# Change account 
+Account changing works by matching any part of a string (eg 'ACCOUNTFEB123' will match on '123').  Therefore make sure that the strings you use to reference accounts are unique relative to your set of account names.   I typically will use the last 5 digits of the account number.
 
 Since everyone's account numbers will be different, and we wish to allow updates to the hotkey code to not wipe out peoples account data, we will allow for a small config file to live on the user's machine that is referenced by the hotkey system.  
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/c2d867be-a37e-460d-ac1a-19e67c481bd0)
@@ -59,3 +57,15 @@ The way that this will work is that up to 20 (more can be added if needed) accou
 
 For the example above 'practice' appears in position 1, the first account that matches 'practice' will be switched to when ctrl+numpad1 is pressed.
 Similarly, '12345' appears in position 2 and therefore the first account that matches '12345' will be selected when ctrl+numpad2 is pressed.
+
+## Installing and Editing Config
+### Install
+* sample config can be found here: https://github.com/cargocultscience/topstepx/blob/main/hotkeys/hotkey-config.js
+* download the config and install it somewhere on your machine.  I highly recommend using C:\topstepx\ as a directory to avoid needing to make edits on hotkey code updates in the future.
+### Edit
+* you may use any text editor to change the value of the config to match your accounts
+* additionally you may use AutoControls built in editor and edit the script "TopStepX Load Config"
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/318fdceb-ba10-4cd0-86e5-694847a9b42d)
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/dac3d7eb-87ca-4661-a9ce-c30e45c6017b)
+
+
