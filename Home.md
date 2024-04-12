@@ -53,7 +53,7 @@ hotkey_accounts = ['practice', '12345']
 The order in which the accounts appears in the above will determine which account maps to which hotkey.  
 The way that this will work is that up to 20 (more can be added if needed) accounts are mapped to hotkeys:
 * ctrl + numpad1...numpad0 for accounts 1-10
-* ctrl + shift + numpad1..numpad0 for accounts 11-20
+* alt + numpad1..numpad0 for accounts 11-20
 
 For the example above 'practice' appears in position 1, the first account that matches 'practice' will be switched to when ctrl+numpad1 is pressed.
 Similarly, '12345' appears in position 2 and therefore the first account that matches '12345' will be selected when ctrl+numpad2 is pressed.
