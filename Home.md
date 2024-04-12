@@ -11,7 +11,8 @@ Hotkey support is currently implemented using a Chrome extension called AutoCont
 4. You may use your keyboard to execute any of the mapped shortcut
 
 # StreamDeck
-![image](https://github.com/cargocultscience/topstepx/assets/28972498/73a6be6b-f71f-46b9-acb8-de41312fe9c5)
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/3ef3ac01-0d43-4ee5-8fd6-8302b7bd766b)
+
 1. StreamDeck profile for TopStepX Hotkeys can be downloaded here [TopStepX.Cargocult.streamDeckProfile](https://github.com/cargocultscience/topstepx/raw/main/hotkeys/TopStepX.Cargocult.streamDeckProfile)
 
 # Order Buttons
@@ -67,5 +68,9 @@ Similarly, '12345' appears in position 2 and therefore the first account that ma
 * additionally you may use AutoControls built in editor and edit the script "TopStepX Load Config"
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/318fdceb-ba10-4cd0-86e5-694847a9b42d)
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/dac3d7eb-87ca-4661-a9ce-c30e45c6017b)
+### StreamDeck
+* once this is in place you can map any StreamDeck key to the account switch key sequences defined above
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/07f962f1-b5be-42a2-9cc2-3bf9a897b767)
+
 
 
