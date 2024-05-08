@@ -3,7 +3,7 @@ Hotkey support is currently implemented using a Chrome extension called AutoCont
 
 **By downloading this code, you agree that it is for entertainment purposes only.  Authors assume no responsibility for any actions this code performs**
 
-**If you find this work useful please considering donating [paypal](https://paypal.me/ChrisBreen?country.x=US&locale.x=en_US) / [venmo]https://account.venmo.com/pay?recipients=chrisbreen&txn=pay so I can buy more TSX combines!**
+**If you find this work useful please considering donating [paypal](https://paypal.me/ChrisBreen?country.x=US&locale.x=en_US) / [venmo](https://account.venmo.com/pay?recipients=chrisbreen&txn=pay) so I can buy more TSX combines!**
 
 1. Download the following extension for Chrome https://www.autocontrol.app/
 2. Import the following file [topstep-auto-control.acs](https://raw.githubusercontent.com/cargocultscience/topstepx/main/hotkeys/topstep-auto-control.acs) into the extension 
