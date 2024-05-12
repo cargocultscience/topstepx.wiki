@@ -16,27 +16,21 @@ Once the text is inserted into the CJS editor click "Save"
 | -------- | ------- |
 | alt + ctrl + b | market buy |
 | alt + ctrl + s | market sell |
+| shift + alt + ctrl + b | join bid |
+| shift + alt + ctrl + s | join ask |
+| alt + ctrl + c | close position |
+| alt + ctrl + r | reverse position |
+| shift + alt + ctrl + c | cancel orders |
+| alt + ctrl + f | flatten all |
+| alt + ctrl + x | cancel all |
+| alt + ctrl + digit1 | market buy quantity 1 |
+| alt + ctrl + digit1 | market buy quantity 1 |
+| alt + ctrl + digit1 | market buy quantity 1 |
+| alt + ctrl + digit1 | market buy quantity 1 |
+| alt + ctrl + digit1 | market buy quantity 1 |
+| alt + ctrl + digit1 | market buy quantity 1 |
+| alt + ctrl + digit1 | market buy quantity 1 |
 
-```
-        // market buy
-        {"keys" : ["alt", "ctrl", "keyb"], "f" : () => buttonClickBuySellMarket(true)},
-        // market sell
-        {"keys" : ["alt", "ctrl", "keys"], "f" : () => buttonClickBuySellMarket(false)},
-        // join bid
-        {"keys" : ["shift", "alt", "ctrl", "keyb"], "f" : () => buttonClickBuySellJoin(true)},
-        // join ask
-        {"keys" : ["shift", "alt", "ctrl", "keys"], "f" : () => buttonClickBuySellJoin(false)},
-        // close position
-        {"keys" : ["alt", "ctrl", "keyc"], "f" : () => buttonClickClosePosition()},
-        // reverse position
-        {"keys" : ["alt", "ctrl", "keyr"], "f" : () => buttonClickReversePosition()},
-        // cancel orders
-        {"keys" : ["shift", "alt", "ctrl", "keyc"], "f" : () => buttonClickCancelOrders()},
-        // flatten all
-        {"keys" : ["alt", "ctrl", "keyf"], "f" : () => buttonClickFlattenAll()},
-        // cancel all
-        {"keys" : ["alt", "ctrl", "keyx"], "f" : () => buttonClickCancelAll()},
-        
         // buy quantity 1 at market
         {"keys" : ["alt", "ctrl", "digit1"], "f" : () => buttonClickBuySellMarketQuantity(true, '1')},
         // buy quantity 2 at market
