@@ -62,33 +62,22 @@ Once the text is inserted into the CJS editor click "Save"
 | alt + ctrl + numpad9 | change contract to MES |
 
 | shift + alt + ctrl + digit1 | set quantity 1 |
-| shift + alt + ctrl + digit1 | set quantity 1 |
-| shift + alt + ctrl + digit1 | set quantity 1 |
-| shift + alt + ctrl + digit1 | set quantity 1 |
-| shift + alt + ctrl + digit1 | set quantity 1 |        
-        // change quantity selected
-        {"keys" : ["shift", "alt", "ctrl", "digit1"], "f" : () => setQuantity(1)},
-        {"keys" : ["shift", "alt", "ctrl", "digit2"], "f" : () => setQuantity(2)},
-        {"keys" : ["shift", "alt", "ctrl", "digit3"], "f" : () => setQuantity(3)},
-        {"keys" : ["shift", "alt", "ctrl", "digit4"], "f" : () => setQuantity(4)},
-        {"keys" : ["shift", "alt", "ctrl", "digit5"], "f" : () => setQuantity(5)},
-        {"keys" : ["shift", "alt", "ctrl", "digit9"], "f" : () => setQuantity(10)},
-        {"keys" : ["shift", "alt", "ctrl", "digit0"], "f" : () => setQuantity(15)},
-        
-        // switch to account
-        {"keys" : ["ctrl", "numpad1"], "f" : () => setAccount(accounts[0])},
-        {"keys" : ["ctrl", "numpad2"], "f" : () => setAccount(accounts[1])},
-        {"keys" : ["ctrl", "numpad3"], "f" : () => setAccount(accounts[2])},
-        {"keys" : ["ctrl", "numpad4"], "f" : () => setAccount(accounts[3])},
-        {"keys" : ["ctrl", "numpad5"], "f" : () => setAccount(accounts[4])},
-        {"keys" : ["ctrl", "numpad6"], "f" : () => setAccount(accounts[5])},
-        {"keys" : ["ctrl", "numpad7"], "f" : () => setAccount(accounts[6])},
-        {"keys" : ["ctrl", "numpad8"], "f" : () => setAccount(accounts[7])},
-        {"keys" : ["ctrl", "numpad9"], "f" : () => setAccount(accounts[8])},
-        
-        // move stop to break even
-        {"keys" : ["alt", "ctrl", "keye"], "f" : () => buttonClickStopBreakEven()},
-```
+| shift + alt + ctrl + digit2 | set quantity 2 |
+| shift + alt + ctrl + digit3 | set quantity 3 |
+| shift + alt + ctrl + digit4 | set quantity 4 |
+| shift + alt + ctrl + digit5 | set quantity 5 |        
+| shift + alt + ctrl + digit9 | set quantity 10 |        
+| shift + alt + ctrl + digit0 | set quantity 15 |        
+| ctrl + numpad1 | change to account 1 |
+| ctrl + numpad2 | change to account 2 |
+| ctrl + numpad3 | change to account 3 |
+| ctrl + numpad4 | change to account 4 |
+| ctrl + numpad5 | change to account 5 |
+| ctrl + numpad6 | change to account 6 |
+| ctrl + numpad7 | change to account 7 |
+| ctrl + numpad8 | change to account 8 |
+| ctrl + numpad9 | change to account 9 |
+| ctrl + alt + e | move stop to break even | 
 
 # Override Hotkey Definitions
 You may provide your own hotkey definitions by providing your own file.  This file must be accessible publicly on the internet.  Setting up your own github is a free way to accomplish this.  Use this file as a template and update the URL in the extension text
