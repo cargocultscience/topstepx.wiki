@@ -3,6 +3,9 @@
 1. Download the following extension for Chrome https://chromewebstore.google.com/detail/custom-javascript-for-web/ddbjnfjiigjmcpcpkmhogomapikjbjdk?hl=en
 
 2. Open TopStepX.com and click the CJS extension.  Load the following text directly into the editor window.
+Once the text is inserted and looks like above click "Save"
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/bdcec847-16e1-461d-9677-d9148cde6ecd)
+
 
 3. Once the file is loaded you should see sections like the following
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/331c03ff-8ec7-4340-9554-15bc18c8603b)
