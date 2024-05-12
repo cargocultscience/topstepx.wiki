@@ -2,8 +2,8 @@
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/65c6c071-591b-49d6-8176-9d67fb01cd20)
 1. Download the following extension for Chrome https://chromewebstore.google.com/detail/custom-javascript-for-web/ddbjnfjiigjmcpcpkmhogomapikjbjdk?hl=en
 
-2. Open TopStepX.com and click the CJS extension.  Load the following text directly into the editor window.
-Once the text is inserted and looks like above click "Save"
+2. Open TopStepX.com and click the CJS extension.  Load the following [text](https://raw.githubusercontent.com/cargocultscience/topstepx/main/hotkeys/topstepx.hotkeys.cjs.bootstrap.js) directly into the editor window.
+Once the text is inserted into the CJS editor click "Save"
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/bdcec847-16e1-461d-9677-d9148cde6ecd)
 
 
