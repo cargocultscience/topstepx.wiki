@@ -129,7 +129,7 @@ You may provide your own hotkey definitions by providing your own file.  This fi
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/47121189-c8d7-4635-8c8c-cc2b1201d238)
 
 # StreamDeck
-![image](https://github.com/cargocultscience/topstepx/assets/28972498/3ef3ac01-0d43-4ee5-8fd6-8302b7bd766b)
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/888204e6-bc65-4e73-8f47-f6a6cbb21d4f)
 
 1. StreamDeck profile for TopStepX Hotkeys can be downloaded here [TopStepX.Cargocult.streamDeckProfile](https://github.com/cargocultscience/topstepx/raw/main/hotkeys/TopStepX.Cargocult.streamDeckProfile)
 
