@@ -4,12 +4,82 @@
 
 2. Open TopStepX.com and click the CJS extension.  Load the following [text](https://raw.githubusercontent.com/cargocultscience/topstepx/main/hotkeys/topstepx.hotkeys.cjs.bootstrap.js) directly into the editor window.
 Once the text is inserted into the CJS editor click "Save"
-![image](https://github.com/cargocultscience/topstepx/assets/28972498/bdcec847-16e1-461d-9677-d9148cde6ecd)
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/4804d62f-dca7-4c54-92b7-41dee53537b2)
 
+3. You may use your keyboard to execute any of the mapped shortcut.   By default the following shortcuts are provided
+```
+   var hotkeys = [
+        {"keys" : ["alt", "ctrl", "keyb"], "f" : () => buttonClickBuySellMarket(true)},
+        {"keys" : ["alt", "ctrl", "keys"], "f" : () => buttonClickBuySellMarket(false)},
+        {"keys" : ["shift", "alt", "ctrl", "keyb"], "f" : () => buttonClickBuySellJoin(true)},
+        {"keys" : ["shift", "alt", "ctrl", "keyb"], "f" : () => buttonClickBuySellJoin(false)},
+        {"keys" : ["alt", "ctrl", "keyc"], "f" : () => buttonClickClosePosition()},
+        {"keys" : ["alt", "ctrl", "keyr"], "f" : () => buttonClickReversePosition()},
+        {"keys" : ["shift", "alt", "ctrl", "keyc"], "f" : () => buttonClickCancelOrders()},
+        {"keys" : ["alt", "ctrl", "keyf"], "f" : () => buttonClickFlattenAll()},
+        {"keys" : ["alt", "ctrl", "keyx"], "f" : () => buttonClickCancelAll()},
+        
+        {"keys" : ["alt", "ctrl", "digit1"], "f" : () => buttonClickBuySellMarketQuantity(true, '1')},
+        {"keys" : ["alt", "ctrl", "digit2"], "f" : () => buttonClickBuySellMarketQuantity(true, '2')},
+        {"keys" : ["alt", "ctrl", "digit3"], "f" : () => buttonClickBuySellMarketQuantity(true, '3')},
+        {"keys" : ["alt", "ctrl", "digit4"], "f" : () => buttonClickBuySellMarketQuantity(true, '4')},
+        {"keys" : ["alt", "ctrl", "digit5"], "f" : () => buttonClickBuySellMarketQuantity(true, '5')},
+        {"keys" : ["alt", "ctrl", "digit9"], "f" : () => buttonClickBuySellMarketQuantity(true, '10')},
+        {"keys" : ["alt", "ctrl", "digit0"], "f" : () => buttonClickBuySellMarketQuantity(true, '15')},
+        {"keys" : ["alt", "ctrl", "f1"], "f" : () => buttonClickBuySellMarketQuantity(false, '1')},
+        {"keys" : ["alt", "ctrl", "f2"], "f" : () => buttonClickBuySellMarketQuantity(false, '2')},
+        {"keys" : ["alt", "ctrl", "f3"], "f" : () => buttonClickBuySellMarketQuantity(false, '3')},
+        {"keys" : ["alt", "ctrl", "f4"], "f" : () => buttonClickBuySellMarketQuantity(false, '4')},
+        {"keys" : ["alt", "ctrl", "f5"], "f" : () => buttonClickBuySellMarketQuantity(false, '5')},
+        {"keys" : ["alt", "ctrl", "f9"], "f" : () => buttonClickBuySellMarketQuantity(false, '10')},
+        {"keys" : ["alt", "ctrl", "f10"], "f" : () => buttonClickBuySellMarketQuantity(false, '15')},
 
-3. Once the file is loaded you should see sections like the following
-![image](https://github.com/cargocultscience/topstepx/assets/28972498/331c03ff-8ec7-4340-9554-15bc18c8603b)
-4. You may use your keyboard to execute any of the mapped shortcut
+        {"keys" : ["alt", "digit1"], "f" : () => buttonClickBuySellJoinQuantity(true, '1')},
+        {"keys" : ["alt", "digit2"], "f" : () => buttonClickBuySellJoinQuantity(true, '2')},
+        {"keys" : ["alt", "digit3"], "f" : () => buttonClickBuySellJoinQuantity(true, '3')},
+        {"keys" : ["alt", "digit4"], "f" : () => buttonClickBuySellJoinQuantity(true, '4')},
+        {"keys" : ["alt", "digit5"], "f" : () => buttonClickBuySellJoinQuantity(true, '5')},
+        {"keys" : ["alt", "digit9"], "f" : () => buttonClickBuySellJoinQuantity(true, '10')},
+        {"keys" : ["alt", "digit10"], "f" : () => buttonClickBuySellJoinQuantity(true, '15')},
+        {"keys" : ["alt", "f1"], "f" : () => buttonClickBuySellJoinQuantity(false, '1')},
+        {"keys" : ["alt", "f2"], "f" : () => buttonClickBuySellJoinQuantity(false, '2')},
+        {"keys" : ["alt", "f3"], "f" : () => buttonClickBuySellJoinQuantity(false, '3')},
+        {"keys" : ["alt", "f4"], "f" : () => buttonClickBuySellJoinQuantity(false, '4')},
+        {"keys" : ["alt", "f5"], "f" : () => buttonClickBuySellJoinQuantity(false, '5')},
+        {"keys" : ["alt", "f9"], "f" : () => buttonClickBuySellJoinQuantity(false, '10')},
+        {"keys" : ["alt", "f10"], "f" : () => buttonClickBuySellJoinQuantity(false, '15')},
+
+        {"keys" : ["alt", "ctrl", "numpad1"], "f" : () => setContract('nq', 10)},
+        {"keys" : ["alt", "ctrl", "numpad2"], "f" : () => setContract('es', 10)},
+        {"keys" : ["alt", "ctrl", "numpad3"], "f" : () => setContract('gc', 10)},
+        {"keys" : ["alt", "ctrl", "numpad4"], "f" : () => setContract('cl', 10)},
+        {"keys" : ["alt", "ctrl", "numpad5"], "f" : () => setContract('nkd', 10)},
+        {"keys" : ["alt", "ctrl", "numpad6"], "f" : () => setContract('ym', 10)},
+        {"keys" : ["alt", "ctrl", "numpad7"], "f" : () => setContract('si', 10)},
+        {"keys" : ["alt", "ctrl", "numpad8"], "f" : () => setContract('mnq', 10)},
+        {"keys" : ["alt", "ctrl", "numpad9"], "f" : () => setContract('mes', 10)},
+        
+        {"keys" : ["shift", "alt", "ctrl", "digit1"], "f" : () => setQuantity(1)},
+        {"keys" : ["shift", "alt", "ctrl", "digit2"], "f" : () => setQuantity(2)},
+        {"keys" : ["shift", "alt", "ctrl", "digit3"], "f" : () => setQuantity(3)},
+        {"keys" : ["shift", "alt", "ctrl", "digit4"], "f" : () => setQuantity(4)},
+        {"keys" : ["shift", "alt", "ctrl", "digit5"], "f" : () => setQuantity(5)},
+        {"keys" : ["shift", "alt", "ctrl", "digit9"], "f" : () => setQuantity(10)},
+        {"keys" : ["shift", "alt", "ctrl", "digit0"], "f" : () => setQuantity(15)},
+        
+        {"keys" : ["ctrl", "numpad1"], "f" : () => setAccount(accounts[0])},
+        {"keys" : ["ctrl", "numpad2"], "f" : () => setAccount(accounts[1])},
+        {"keys" : ["ctrl", "numpad3"], "f" : () => setAccount(accounts[2])},
+        {"keys" : ["ctrl", "numpad4"], "f" : () => setAccount(accounts[3])},
+        {"keys" : ["ctrl", "numpad5"], "f" : () => setAccount(accounts[4])},
+        {"keys" : ["ctrl", "numpad6"], "f" : () => setAccount(accounts[5])},
+        {"keys" : ["ctrl", "numpad7"], "f" : () => setAccount(accounts[6])},
+        {"keys" : ["ctrl", "numpad8"], "f" : () => setAccount(accounts[7])},
+        {"keys" : ["ctrl", "numpad9"], "f" : () => setAccount(accounts[8])},
+        {"keys" : ["alt", "ctrl", "keye"], "f" : () => buttonClickStopBreakEven()},
+    ];
+```
+
 
 # StreamDeck
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/3ef3ac01-0d43-4ee5-8fd6-8302b7bd766b)
