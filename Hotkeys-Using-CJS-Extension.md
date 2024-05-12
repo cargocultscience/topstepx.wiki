@@ -1,8 +1,9 @@
 0. Ensure that you have the "Order Panel" somewhere on the TSX page layout.  DOM traders take note, you may have turned this off.
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/65c6c071-591b-49d6-8176-9d67fb01cd20)
-1. Download the following extension for Chrome https://www.autocontrol.app/
-2. Import the following file [topstep-auto-control.acs](https://raw.githubusercontent.com/cargocultscience/topstepx/main/hotkeys/topstep-auto-control.acs) into the extension 
-![image](https://github.com/cargocultscience/topstepx/assets/28972498/e64c03de-7827-4b09-a3c5-e81a057399be)
+1. Download the following extension for Chrome https://chromewebstore.google.com/detail/custom-javascript-for-web/ddbjnfjiigjmcpcpkmhogomapikjbjdk?hl=en
+
+2. Open TopStepX.com and click the CJS extension.  Load the following text directly into the editor window.
+
 3. Once the file is loaded you should see sections like the following
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/331c03ff-8ec7-4340-9554-15bc18c8603b)
 4. You may use your keyboard to execute any of the mapped shortcut
