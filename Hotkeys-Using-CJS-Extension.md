@@ -12,6 +12,7 @@ Once the text is inserted into the CJS editor click "Save"
 
 3. You may use your keyboard to execute any of the mapped shortcut.   By default the following shortcuts are provided
 ```
+        // market buy
         {"keys" : ["alt", "ctrl", "keyb"], "f" : () => buttonClickBuySellMarket(true)},
         // market sell
         {"keys" : ["alt", "ctrl", "keys"], "f" : () => buttonClickBuySellMarket(false)},
