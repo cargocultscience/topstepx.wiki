@@ -3,6 +3,7 @@ Hotkey support is currently implemented using a Chrome extension called AutoCont
 
 **By downloading this code, you agree that it is for entertainment purposes only.  Authors assume no responsibility for any actions this code performs**
 
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/fcda4247-51ce-4dd5-95bc-8bef88c3734d)
 **If you find this work useful, please considering donating [paypal](https://paypal.me/ChrisBreen?country.x=US&locale.x=en_US) / [venmo](https://account.venmo.com/pay?recipients=chrisbreen&txn=pay) so I can buy more TSX combines!**
 
 ## Hotkeys Using [CJS](Hotkeys-Using-CJS-Extension) Extension 
