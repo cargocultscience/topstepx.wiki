@@ -60,7 +60,6 @@ Once the text is inserted into the CJS editor click "Save"
 | alt + ctrl + numpad7 | change contract to SI |
 | alt + ctrl + numpad8 | change contract to MNQ |
 | alt + ctrl + numpad9 | change contract to MES |
-
 | shift + alt + ctrl + digit1 | set quantity 1 |
 | shift + alt + ctrl + digit2 | set quantity 2 |
 | shift + alt + ctrl + digit3 | set quantity 3 |
