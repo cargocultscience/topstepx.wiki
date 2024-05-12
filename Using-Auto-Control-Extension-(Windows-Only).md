@@ -8,7 +8,7 @@
 4. You may use your keyboard to execute any of the mapped shortcut
 
 # StreamDeck
-![image](https://github.com/cargocultscience/topstepx/assets/28972498/3ef3ac01-0d43-4ee5-8fd6-8302b7bd766b)
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/ea1071dd-10f9-47fd-9080-4ca117118f8a)
 
 1. StreamDeck profile for TopStepX Hotkeys can be downloaded here [TopStepX.Cargocult.streamDeckProfile](https://github.com/cargocultscience/topstepx/raw/main/hotkeys/TopStepX.Cargocult.streamDeckProfile)
 
