@@ -12,6 +12,7 @@ Once the text is inserted into the CJS editor click "Save"
 
 3. You may use your keyboard to execute any of the mapped shortcut.   By default the following shortcuts are provided
 | key sequence | TSX actions |
+| -------- | ------- |
 | alt + ctrl + b | market buy |
 | alt + ctrl + s | market sell |
 
