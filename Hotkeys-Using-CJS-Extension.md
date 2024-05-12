@@ -24,82 +24,48 @@ Once the text is inserted into the CJS editor click "Save"
 | alt + ctrl + f | flatten all |
 | alt + ctrl + x | cancel all |
 | alt + ctrl + digit1 | market buy quantity 1 |
-| alt + ctrl + digit1 | market buy quantity 1 |
-| alt + ctrl + digit1 | market buy quantity 1 |
-| alt + ctrl + digit1 | market buy quantity 1 |
-| alt + ctrl + digit1 | market buy quantity 1 |
-| alt + ctrl + digit1 | market buy quantity 1 |
-| alt + ctrl + digit1 | market buy quantity 1 |
+| alt + ctrl + digit2 | market buy quantity 1 |
+| alt + ctrl + digit3 | market buy quantity 1 |
+| alt + ctrl + digit4 | market buy quantity 1 |
+| alt + ctrl + digit5 | market buy quantity 1 |
+| alt + ctrl + digit9 | market buy quantity 10 |
+| alt + ctrl + digit0 | market buy quantity 15 |
+| alt + ctrl + f1 | market sell quantity 1 |
+| alt + ctrl + f2 | market sell quantity 2 |
+| alt + ctrl + f3 | market sell quantity 3 |
+| alt + ctrl + f4 | market sell quantity 4 |
+| alt + ctrl + f5 | market sell quantity 5 |
+| alt + ctrl + f9 | market sell quantity 10 |
+| alt + ctrl + f10 | market sell quantity 15 |
+| alt + digit1 | join bid quantity 1 |
+| alt + digit2 | join bid quantity 2 |
+| alt + digit3 | join bid quantity 3 |
+| alt + digit4 | join bid quantity 4 |
+| alt + digit5 | join bid quantity 5 |
+| alt + digit9 | join bid quantity 10 |
+| alt + digit0 | join bid quantity 15 |
+| alt + f1 | join ask quantity 1 |
+| alt + f2 | join ask quantity 2 |
+| alt + f3 | join ask quantity 3 |
+| alt + f4 | join ask quantity 4 |
+| alt + f5 | join ask quantity 5 |
+| alt + f9 | join ask quantity 10 |
+| alt + f10 | join ask quantity 15 |
+| alt + ctrl + numpad1 | change contract to NQ |
+| alt + ctrl + numpad2 | change contract to ES |
+| alt + ctrl + numpad3 | change contract to GC |
+| alt + ctrl + numpad4 | change contract to CL |
+| alt + ctrl + numpad5 | change contract to NKD |
+| alt + ctrl + numpad6 | change contract to YM |
+| alt + ctrl + numpad7 | change contract to SI |
+| alt + ctrl + numpad8 | change contract to MNQ |
+| alt + ctrl + numpad9 | change contract to MES |
 
-        // buy quantity 1 at market
-        {"keys" : ["alt", "ctrl", "digit1"], "f" : () => buttonClickBuySellMarketQuantity(true, '1')},
-        // buy quantity 2 at market
-        {"keys" : ["alt", "ctrl", "digit2"], "f" : () => buttonClickBuySellMarketQuantity(true, '2')},
-        // buy quantity 3 at market
-        {"keys" : ["alt", "ctrl", "digit3"], "f" : () => buttonClickBuySellMarketQuantity(true, '3')},
-        // buy quantity 4 at market
-        {"keys" : ["alt", "ctrl", "digit4"], "f" : () => buttonClickBuySellMarketQuantity(true, '4')},
-        // buy quantity 5 at market
-        {"keys" : ["alt", "ctrl", "digit5"], "f" : () => buttonClickBuySellMarketQuantity(true, '5')},
-        // buy quantity 10 at market
-        {"keys" : ["alt", "ctrl", "digit9"], "f" : () => buttonClickBuySellMarketQuantity(true, '10')},
-        // buy quantity 15 at market
-        {"keys" : ["alt", "ctrl", "digit0"], "f" : () => buttonClickBuySellMarketQuantity(true, '15')},
-        // sell quantity 1 at market
-        {"keys" : ["alt", "ctrl", "f1"], "f" : () => buttonClickBuySellMarketQuantity(false, '1')},
-        // sell quantity 2 at market
-        {"keys" : ["alt", "ctrl", "f2"], "f" : () => buttonClickBuySellMarketQuantity(false, '2')},
-        // sell quantity 3 at market
-        {"keys" : ["alt", "ctrl", "f3"], "f" : () => buttonClickBuySellMarketQuantity(false, '3')},
-        // sell quantity 4 at market
-        {"keys" : ["alt", "ctrl", "f4"], "f" : () => buttonClickBuySellMarketQuantity(false, '4')},
-        // sell quantity 5 at market
-        {"keys" : ["alt", "ctrl", "f5"], "f" : () => buttonClickBuySellMarketQuantity(false, '5')},
-        // sell quantity 10 at market
-        {"keys" : ["alt", "ctrl", "f9"], "f" : () => buttonClickBuySellMarketQuantity(false, '10')},
-        // sell quantity 15 at market
-        {"keys" : ["alt", "ctrl", "f10"], "f" : () => buttonClickBuySellMarketQuantity(false, '15')},
-
-        // join bid with quantity 1
-        {"keys" : ["alt", "digit1"], "f" : () => buttonClickBuySellJoinQuantity(true, '1')},
-        // join bid with quantity 2
-        {"keys" : ["alt", "digit2"], "f" : () => buttonClickBuySellJoinQuantity(true, '2')},
-        // join bid with quantity 3
-        {"keys" : ["alt", "digit3"], "f" : () => buttonClickBuySellJoinQuantity(true, '3')},
-        // join bid with quantity 4
-        {"keys" : ["alt", "digit4"], "f" : () => buttonClickBuySellJoinQuantity(true, '4')},
-        // join bid with quantity 5
-        {"keys" : ["alt", "digit5"], "f" : () => buttonClickBuySellJoinQuantity(true, '5')},
-        // join bid with quantity 10
-        {"keys" : ["alt", "digit9"], "f" : () => buttonClickBuySellJoinQuantity(true, '10')},
-        // join bid with quantity 15
-        {"keys" : ["alt", "digit0"], "f" : () => buttonClickBuySellJoinQuantity(true, '15')},
-        // join ask with quantity 1
-        {"keys" : ["alt", "f1"], "f" : () => buttonClickBuySellJoinQuantity(false, '1')},
-        // join ask with quantity 2
-        {"keys" : ["alt", "f2"], "f" : () => buttonClickBuySellJoinQuantity(false, '2')},
-        // join ask with quantity 3
-        {"keys" : ["alt", "f3"], "f" : () => buttonClickBuySellJoinQuantity(false, '3')},
-        // join ask with quantity 4
-        {"keys" : ["alt", "f4"], "f" : () => buttonClickBuySellJoinQuantity(false, '4')},
-        // join ask with quantity 5
-        {"keys" : ["alt", "f5"], "f" : () => buttonClickBuySellJoinQuantity(false, '5')},
-        // join ask with quantity 10
-        {"keys" : ["alt", "f9"], "f" : () => buttonClickBuySellJoinQuantity(false, '10')},
-        // join ask with quantity 15
-        {"keys" : ["alt", "f10"], "f" : () => buttonClickBuySellJoinQuantity(false, '15')},
-
-        // change contract
-        {"keys" : ["alt", "ctrl", "numpad1"], "f" : () => setContract('nq', 10)},
-        {"keys" : ["alt", "ctrl", "numpad2"], "f" : () => setContract('es', 10)},
-        {"keys" : ["alt", "ctrl", "numpad3"], "f" : () => setContract('gc', 10)},
-        {"keys" : ["alt", "ctrl", "numpad4"], "f" : () => setContract('cl', 10)},
-        {"keys" : ["alt", "ctrl", "numpad5"], "f" : () => setContract('nkd', 10)},
-        {"keys" : ["alt", "ctrl", "numpad6"], "f" : () => setContract('ym', 10)},
-        {"keys" : ["alt", "ctrl", "numpad7"], "f" : () => setContract('si', 10)},
-        {"keys" : ["alt", "ctrl", "numpad8"], "f" : () => setContract('mnq', 10)},
-        {"keys" : ["alt", "ctrl", "numpad9"], "f" : () => setContract('mes', 10)},
-        
+| shift + alt + ctrl + digit1 | set quantity 1 |
+| shift + alt + ctrl + digit1 | set quantity 1 |
+| shift + alt + ctrl + digit1 | set quantity 1 |
+| shift + alt + ctrl + digit1 | set quantity 1 |
+| shift + alt + ctrl + digit1 | set quantity 1 |        
         // change quantity selected
         {"keys" : ["shift", "alt", "ctrl", "digit1"], "f" : () => setQuantity(1)},
         {"keys" : ["shift", "alt", "ctrl", "digit2"], "f" : () => setQuantity(2)},
