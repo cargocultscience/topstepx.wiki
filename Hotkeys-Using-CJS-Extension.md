@@ -80,6 +80,9 @@ Once the text is inserted into the CJS editor click "Save"
     ];
 ```
 
+# Override Hotkey Definitions
+You may provide your own hotkey definitions by providing your own file.  This file must be accessible publicly on the internet.  Setting up your own github is a free way to accomplish this.  Use this file as a template and update the URL in the extension text
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/47121189-c8d7-4635-8c8c-cc2b1201d238)
 
 # StreamDeck
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/3ef3ac01-0d43-4ee5-8fd6-8302b7bd766b)
