@@ -11,6 +11,7 @@ Once the text is inserted into the CJS editor click "Save"
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/4804d62f-dca7-4c54-92b7-41dee53537b2)
 
 3. You may use your keyboard to execute any of the mapped shortcut.   By default the following shortcuts are provided
+
 | key sequence | TSX actions |
 | -------- | ------- |
 | alt + ctrl + b | market buy |
