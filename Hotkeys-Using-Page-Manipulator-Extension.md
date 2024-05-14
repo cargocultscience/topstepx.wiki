@@ -141,7 +141,7 @@ All keys listed in the brackets ([....]) must be pressed for the action to fire.
 
 ## Change contract
 * Generic function added to switch to any symbol 
-* es, nq, gc, cl, ym, nkd, rty, si, mnq, mes explicitly mapped to numpad 1-9
+* es, nq, gc, cl, ym, nkd, rty, si, mnq, mes explicitly mapped (see above)
 
 ## Change account 
 Account changing works by matching any part of a string (eg 'ACCOUNTFEB123' will match on '123').  Therefore make sure that the strings you use to reference accounts are unique relative to your set of account names.   I typically will use the last 5 digits of the account number.
