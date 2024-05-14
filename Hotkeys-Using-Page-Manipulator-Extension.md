@@ -141,4 +141,7 @@ Account changing works by matching any part of a string (eg 'ACCOUNTFEB123' will
 To change the accounts that you switch to edit the following array in the extension bootstrap text:
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/84aa6c33-a7e3-43f7-940b-b1ae974fd692)
 
+# Notes
+On some keyboards (MacBook) you may need to press "fn" to activation function keys which are required for keybinds that use function keys.
+
 
