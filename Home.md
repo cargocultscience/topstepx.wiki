@@ -1,5 +1,5 @@
 # Hotkeys
-Hotkey support is currently implemented using a Chrome extensions which allows the execution of JavaScript for a given key press combination.  The JavaScript is used to search for page elements (eg Buttons) and preform actions (eg click event).  Note that if TopStepX changes the HTML structure of the page this approach *may* break until updates can be made to index into the right element.  
+Hotkey support is currently implemented using Chrome extensions which allows the execution of JavaScript for a given key press combination.  The JavaScript is used to search for page elements (eg Buttons) and preform actions (eg click event).  Note that if TopStepX changes the HTML structure of the page this approach *may* break until updates can be made to index into the right element.  
 
 **By downloading this code, you agree that it is for entertainment purposes only.  Authors assume no responsibility for any actions this code performs**
 
