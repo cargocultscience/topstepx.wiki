@@ -111,7 +111,9 @@ All keys listed in the brackets ([....]) must be pressed for the action to fire.
 
 1. StreamDeck profile for TopStepX Hotkeys can be downloaded here [TopStepX.Cargocult.PageManipulator.streamDeckProfile](https://github.com/cargocultscience/topstepx/raw/main/hotkeys/TopStepX.Cargocult.PageManipulator.streamDeckProfile)
 
-# Order Buttons
+# Mapped Functionality
+
+## Order Buttons
 * Buy
 * Sell
 * Join Bid
@@ -122,20 +124,20 @@ All keys listed in the brackets ([....]) must be pressed for the action to fire.
 * Flatten All
 * Cancel All
 
-# Set Quantity 
+## Set Quantity 
 * Hotkeys for setting the value of the quantity box to 1,2,3,4,5,10,15
 
-# Market Buy/Sell Quantity
+## Market Buy/Sell Quantity
 * Hotkeys for buy/sell of 1,2,3,4,5,10,15
 
-# Join Passive Side of Book At Fixed Quantity
+## Join Passive Side of Book At Fixed Quantity
 * Hotkeys for buy/sell of 1,2,3,4,5,10,15
 
-# Change contract
+## Change contract
 * Generic function added to switch to any symbol 
 * es, nq, gc, cl, ym, nkd, rty, si, mnq, mes explicitly mapped to numpad 1-9
 
-# Change account 
+## Change account 
 Account changing works by matching any part of a string (eg 'ACCOUNTFEB123' will match on '123').  Therefore make sure that the strings you use to reference accounts are unique relative to your set of account names.   I typically will use the last 5 digits of the account number.
 
 To change the accounts that you switch to edit the following array in the extension bootstrap text:
