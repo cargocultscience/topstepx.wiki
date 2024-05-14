@@ -20,7 +20,8 @@
 Finally click the "Manipulate" button ensure that your Page Manipulator icon shows "on" 
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/50a860fb-5b7f-45f7-9735-b8ee8e9b7fad)
 
-3. You may use your keyboard to execute any of the mapped shortcut.   By default the following shortcuts are provided
+# Default Hotkey Definitions
+You may use your keyboard to execute any of the mapped shortcuts: 
 
 | key sequence | TSX actions |
 | -------- | ------- |
