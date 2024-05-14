@@ -9,4 +9,4 @@ Hotkey support is currently implemented using a Chrome extensions which allows t
 | Version | Windows | OSX | Linux |
 | -------- | ------- | -------- | ------- |
 | [Page Manipulator](Hotkeys-Using-Page-Manipulator-Extension) Extension | Yes | Yes | Yes |
-| [(Deprecated) AutoControl Extension](Using-Auto-Control-Extension-(Windows-Only)) | Yes | No | No | 
+| [(Deprecated) AutoControl](Using-Auto-Control-Extension-(Windows-Only)) Extension | Yes | No | No | 
