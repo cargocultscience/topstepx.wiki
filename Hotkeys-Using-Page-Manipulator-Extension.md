@@ -91,6 +91,7 @@ Finally click the "Manipulate" button ensure that your Page Manipulator icon sho
 # Override Hotkey Definitions
 You may provide your own hotkey definitions by editing the code inside the Page Manipulator script:
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/66434281-6af8-476e-95ac-bc452bb2687c)
+All keys listed in the brackets ([....]) must be pressed for the action to fire.  For example [key1, key2, key3] means that key1, key2 and key3 must all be pushed to fire that action.
 
 * "modifier" keys are:
   * shift
@@ -98,10 +99,11 @@ You may provide your own hotkey definitions by editing the code inside the Page 
   * alt
   * meta
 
-Letters are 'key' plus the letter so 'e' will be 'keye'
+* Letters are 'key' plus the letter 
+  * eg. 'e' will be 'keye'
 
-Numbers appear as digit0...digit9
-F-Keys are f1...f12
+* Numbers appear as digit0...digit9
+* F-Keys are f1...f12
 
 
 # StreamDeck
