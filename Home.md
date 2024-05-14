@@ -7,6 +7,6 @@ Hotkey support is currently implemented using a Chrome extension called AutoCont
 **If you find this work useful, please considering donating [paypal](https://paypal.me/ChrisBreen?country.x=US&locale.x=en_US) / [venmo](https://account.venmo.com/pay?recipients=chrisbreen&txn=pay) so I can buy more TSX combines!**
 
 | Version | Windows | OSX | Linux |
-
-| Hotkeys Using [Page Manipulator](Hotkeys-Using-Page-Manipulator-Extension) Extension | 
-## Hotkeys Using [(Deprecated) AutoControl Extension](Using-Auto-Control-Extension-(Windows-Only)) (Windows Only)
+| -------- | ------- | -------- | ------- |
+| Hotkeys Using [Page Manipulator](Hotkeys-Using-Page-Manipulator-Extension) Extension | Yes | Yes | Yes |
+## Hotkeys Using [(Deprecated) AutoControl Extension](Using-Auto-Control-Extension-(Windows-Only)) | Yes | No | No | 
