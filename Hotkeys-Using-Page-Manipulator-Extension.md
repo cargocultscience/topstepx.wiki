@@ -10,8 +10,11 @@
 
 3. Open TopStepX.com and click the Page Manipulator extension icon.  
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/52edd5a8-f8e7-44d0-8644-439847250826)
+* Click JavaScript button
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/f5a59394-7334-4394-a7f5-56ca7ecd41ed)
+* Click "New"
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/795cc880-8a9e-4a60-80bf-d8cf6fdbcdb0)
+* Give a name of "topstepx" 
 
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/2c74e3f6-6c7f-4175-8eef-624c83ef5356)
 * Copy and paste the following [text](https://raw.githubusercontent.com/cargocultscience/topstepx/main/hotkeys/topstepx.hotkeys.pagemanipulator.bootstrap.js) directly into the editor window.
