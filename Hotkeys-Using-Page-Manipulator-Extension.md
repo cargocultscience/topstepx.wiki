@@ -17,11 +17,6 @@
 * Type "topstepx.com" for "Active Websites"
 * Select "Recursive" for "Matching Pages"
 
-
-
-
-![image](https://github.com/cargocultscience/topstepx/assets/28972498/4804d62f-dca7-4c54-92b7-41dee53537b2)
-
 3. You may use your keyboard to execute any of the mapped shortcut.   By default the following shortcuts are provided
 
 | key sequence | TSX actions |
@@ -63,15 +58,15 @@
 | alt + f5 | join ask quantity 5 |
 | alt + f9 | join ask quantity 10 |
 | alt + f10 | join ask quantity 15 |
-| alt + ctrl + numpad1 | change contract to NQ |
-| alt + ctrl + numpad2 | change contract to ES |
-| alt + ctrl + numpad3 | change contract to GC |
-| alt + ctrl + numpad4 | change contract to CL |
-| alt + ctrl + numpad5 | change contract to NKD |
-| alt + ctrl + numpad6 | change contract to YM |
-| alt + ctrl + numpad7 | change contract to SI |
-| alt + ctrl + numpad8 | change contract to MNQ |
-| alt + ctrl + numpad9 | change contract to MES |
+| alt + ctrl + u | change contract to NQ |
+| alt + ctrl + i | change contract to ES |
+| alt + ctrl + o | change contract to GC |
+| alt + ctrl + p | change contract to CL |
+| alt + ctrl + g | change contract to NKD |
+| alt + ctrl + h | change contract to YM |
+| alt + ctrl + j | change contract to SI |
+| alt + ctrl + k | change contract to MNQ |
+| alt + ctrl + l | change contract to MES |
 | shift + alt + ctrl + digit1 | set quantity 1 |
 | shift + alt + ctrl + digit2 | set quantity 2 |
 | shift + alt + ctrl + digit3 | set quantity 3 |
@@ -79,20 +74,32 @@
 | shift + alt + ctrl + digit5 | set quantity 5 |        
 | shift + alt + ctrl + digit9 | set quantity 10 |        
 | shift + alt + ctrl + digit0 | set quantity 15 |        
-| ctrl + numpad1 | change to account 1 |
-| ctrl + numpad2 | change to account 2 |
-| ctrl + numpad3 | change to account 3 |
-| ctrl + numpad4 | change to account 4 |
-| ctrl + numpad5 | change to account 5 |
-| ctrl + numpad6 | change to account 6 |
-| ctrl + numpad7 | change to account 7 |
-| ctrl + numpad8 | change to account 8 |
-| ctrl + numpad9 | change to account 9 |
+| alt + ctrl + u | change to account 1 |
+| alt + ctrl + i | change to account 2 |
+| alt + ctrl + o | change to account 3 |
+| alt + ctrl + p | change to account 4 |
+| alt + ctrl + g | change to account 5 |
+| alt + ctrl + h | change to account 6 |
+| alt + ctrl + j | change to account 7 |
+| alt + ctrl + k | change to account 8 |
+| alt + ctrl + l | change to account 9 |
 | ctrl + alt + e | move stop to break even | 
 
 # Override Hotkey Definitions
-You may provide your own hotkey definitions by providing your own file.  This file must be accessible publicly on the internet.  Setting up your own github is a free way to accomplish this.  Use this file as a template and update the URL in the extension text
-![image](https://github.com/cargocultscience/topstepx/assets/28972498/47121189-c8d7-4635-8c8c-cc2b1201d238)
+You may provide your own hotkey definitions by editing the code inside the Page Manipulator script:
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/66434281-6af8-476e-95ac-bc452bb2687c)
+
+Valid "modifier" keys are:
+* shift
+* ctrl
+* alt
+* meta
+
+Letters are 'key' plus the letter so 'e' will be 'keye'
+
+Numbers appear as digit0...digit9
+F-Keys are f1...f12
+
 
 # StreamDeck
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/888204e6-bc65-4e73-8f47-f6a6cbb21d4f)
