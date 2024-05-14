@@ -11,11 +11,12 @@
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/f5a59394-7334-4394-a7f5-56ca7ecd41ed)
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/795cc880-8a9e-4a60-80bf-d8cf6fdbcdb0)
 
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/2c74e3f6-6c7f-4175-8eef-624c83ef5356)
 
 
+Load the following [text](https://raw.githubusercontent.com/cargocultscience/topstepx/main/hotkeys/topstepx.hotkeys.pagemanipulator.bootstrap.js) directly into the editor window.
 
-Load the following [text](https://raw.githubusercontent.com/cargocultscience/topstepx/main/hotkeys/topstepx.hotkeys.cjs.bootstrap.js) directly into the editor window.
-Once the text is inserted into the CJS editor click "Save"
+
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/4804d62f-dca7-4c54-92b7-41dee53537b2)
 
 3. You may use your keyboard to execute any of the mapped shortcut.   By default the following shortcuts are provided
