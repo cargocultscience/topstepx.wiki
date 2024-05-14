@@ -12,9 +12,12 @@
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/795cc880-8a9e-4a60-80bf-d8cf6fdbcdb0)
 
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/2c74e3f6-6c7f-4175-8eef-624c83ef5356)
+* Load the following [text](https://raw.githubusercontent.com/cargocultscience/topstepx/main/hotkeys/topstepx.hotkeys.pagemanipulator.bootstrap.js) directly into the editor window.
+* Click "Active" checkbox
+* Type "topstepx.com" for "Active Websites"
+* Select "Recursive" for "Matching Pages"
 
 
-Load the following [text](https://raw.githubusercontent.com/cargocultscience/topstepx/main/hotkeys/topstepx.hotkeys.pagemanipulator.bootstrap.js) directly into the editor window.
 
 
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/4804d62f-dca7-4c54-92b7-41dee53537b2)
