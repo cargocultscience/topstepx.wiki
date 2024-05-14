@@ -93,10 +93,10 @@ You may provide your own hotkey definitions by editing the code inside the Page 
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/66434281-6af8-476e-95ac-bc452bb2687c)
 
 * "modifier" keys are:
- * shift
- * ctrl
- * alt
- * meta
+  * shift
+  * ctrl
+  * alt
+  * meta
 
 Letters are 'key' plus the letter so 'e' will be 'keye'
 
