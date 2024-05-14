@@ -160,6 +160,6 @@ To change the accounts that you switch to edit the following array in the extens
 # Notes
 On some keyboards (MacBook) you may need to press "fn" to activate function keys which are required for keybinds that use function keys.
 
-If you click anywhere on TSX platform other than the Order Panel, you will have to click anywhere on the control panel in order to regain hotkey functionality.
+If you click anywhere on TSX platform other than the Order Panel, you will have to click anywhere on the Control Panel in order to regain hotkey functionality.
 
 
