@@ -134,6 +134,6 @@ F-Keys are f1...f12
 Account changing works by matching any part of a string (eg 'ACCOUNTFEB123' will match on '123').  Therefore make sure that the strings you use to reference accounts are unique relative to your set of account names.   I typically will use the last 5 digits of the account number.
 
 To change the accounts that you switch to edit the following array in the extension bootstrap text:
-![image](https://github.com/cargocultscience/topstepx/assets/28972498/914af822-5bb0-4672-9cca-1408d1eaf0ea)
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/84aa6c33-a7e3-43f7-940b-b1ae974fd692)
 
 
