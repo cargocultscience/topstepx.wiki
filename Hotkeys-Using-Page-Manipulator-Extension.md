@@ -8,6 +8,8 @@
 
 2. Open TopStepX.com and click the CJS extension icon.  
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/52edd5a8-f8e7-44d0-8644-439847250826)
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/f5a59394-7334-4394-a7f5-56ca7ecd41ed)
+
 
 
 Load the following [text](https://raw.githubusercontent.com/cargocultscience/topstepx/main/hotkeys/topstepx.hotkeys.cjs.bootstrap.js) directly into the editor window.
