@@ -8,7 +8,7 @@
 
 2. Install the [Page Manipulator](https://chromewebstore.google.com/detail/page-manipulator/mdhellggnoabbnnchkeniomkpghbekko) Chrome Extension
 
-3. Open TopStepX.com and click the Page Manipulator extension icon.  
+3. Open [TopStepX](topstepx.com) and click the Page Manipulator extension icon.  
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/52edd5a8-f8e7-44d0-8644-439847250826)
 * Click JavaScript button
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/f5a59394-7334-4394-a7f5-56ca7ecd41ed)
