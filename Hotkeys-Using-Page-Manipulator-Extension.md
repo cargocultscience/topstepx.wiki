@@ -8,9 +8,13 @@
 1. Ensure that you have the "Order Panel" somewhere on the TSX page layout.  DOM traders take note, you may have turned this off.
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/65c6c071-591b-49d6-8176-9d67fb01cd20)
 
-2. Install the [Page Manipulator](https://chromewebstore.google.com/detail/page-manipulator/mdhellggnoabbnnchkeniomkpghbekko) Chrome Extension
+2. Change Order Type to Market.
 
-3. Open [TopStepX](topstepx.com) and click the Page Manipulator extension icon.  
+![image](https://github.com/cargocultscience/topstepx/assets/154296113/9d66a6d8-fd50-4a1f-ad68-b91522d46dda)
+
+3. Install the [Page Manipulator](https://chromewebstore.google.com/detail/page-manipulator/mdhellggnoabbnnchkeniomkpghbekko) Chrome Extension
+
+4. Open [TopStepX](topstepx.com) and click the Page Manipulator extension icon.  
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/52edd5a8-f8e7-44d0-8644-439847250826)
 * Click JavaScript button
 
