@@ -8,5 +8,5 @@ Hotkey support is currently implemented using a Chrome extension called AutoCont
 
 | Version | Windows | OSX | Linux |
 | -------- | ------- | -------- | ------- |
-| Hotkeys Using [Page Manipulator](Hotkeys-Using-Page-Manipulator-Extension) Extension | Yes | Yes | Yes |
-| Hotkeys Using [(Deprecated) AutoControl Extension](Using-Auto-Control-Extension-(Windows-Only)) | Yes | No | No | 
+| [Page Manipulator](Hotkeys-Using-Page-Manipulator-Extension) Extension | Yes | Yes | Yes |
+| [(Deprecated) AutoControl Extension](Using-Auto-Control-Extension-(Windows-Only)) | Yes | No | No | 
