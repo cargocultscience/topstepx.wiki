@@ -77,16 +77,16 @@ Finally click the "Manipulate" button ensure that your Page Manipulator icon sho
 | shift + alt + ctrl + digit5 | set quantity 5 |        
 | shift + alt + ctrl + digit9 | set quantity 10 |        
 | shift + alt + ctrl + digit0 | set quantity 15 |        
-| alt + ctrl + u | change to account 1 |
-| alt + ctrl + i | change to account 2 |
-| alt + ctrl + o | change to account 3 |
-| alt + ctrl + p | change to account 4 |
-| alt + ctrl + g | change to account 5 |
-| alt + ctrl + h | change to account 6 |
-| alt + ctrl + j | change to account 7 |
-| alt + ctrl + k | change to account 8 |
-| alt + ctrl + l | change to account 9 |
-| ctrl + alt + e | move stop to break even | 
+| shift + alt + ctrl + u | change to account 1 |
+| shift + alt + ctrl + i | change to account 2 |
+| shift + alt + ctrl + o | change to account 3 |
+| shift + alt + ctrl + p | change to account 4 |
+| shift + alt + ctrl + g | change to account 5 |
+| shift + alt + ctrl + h | change to account 6 |
+| shift + alt + ctrl + j | change to account 7 |
+| shift + alt + ctrl + k | change to account 8 |
+| shift + alt + ctrl + l | change to account 9 |
+| shift + ctrl + alt + e | move stop to break even | 
 
 # Override Hotkey Definitions
 You may provide your own hotkey definitions by editing the code inside the Page Manipulator script:
