@@ -1,12 +1,14 @@
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/fcda4247-51ce-4dd5-95bc-8bef88c3734d)
 **If you find this work useful, please considering donating [paypal](https://paypal.me/ChrisBreen?country.x=US&locale.x=en_US) / [venmo](https://account.venmo.com/pay?recipients=chrisbreen&txn=pay) so I can buy more TSX combines!**
 
-0. Ensure that you have the "Order Panel" somewhere on the TSX page layout.  DOM traders take note, you may have turned this off.
+# Installation and Setup
+
+1. Ensure that you have the "Order Panel" somewhere on the TSX page layout.  DOM traders take note, you may have turned this off.
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/65c6c071-591b-49d6-8176-9d67fb01cd20)
 
-1. Install the [Page Manipulator](https://chromewebstore.google.com/detail/page-manipulator/mdhellggnoabbnnchkeniomkpghbekko) Chrome Extension
+2. Install the [Page Manipulator](https://chromewebstore.google.com/detail/page-manipulator/mdhellggnoabbnnchkeniomkpghbekko) Chrome Extension
 
-2. Open TopStepX.com and click the Page Manipulator extension icon.  
+3. Open TopStepX.com and click the Page Manipulator extension icon.  
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/52edd5a8-f8e7-44d0-8644-439847250826)
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/f5a59394-7334-4394-a7f5-56ca7ecd41ed)
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/795cc880-8a9e-4a60-80bf-d8cf6fdbcdb0)
