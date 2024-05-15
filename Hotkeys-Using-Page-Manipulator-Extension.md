@@ -6,7 +6,7 @@
 # Installation and Setup
 
 
-1. Ensure that you have the "Order Panel" somewhere on the TSX page layout.  Change Order Type to Market. DOM traders take note, you may have removed the order panel.
+1. Ensure that you have the "Order Panel" somewhere on the TSX page layout.  Change Order Type to Market. _DOM traders take note, you may have removed the order panel._
 
 ![image](https://github.com/cargocultscience/topstepx/assets/154296113/9d66a6d8-fd50-4a1f-ad68-b91522d46dda)
 
