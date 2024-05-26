@@ -155,6 +155,12 @@ Account changing works by matching any part of a string (eg 'ACCOUNTFEB123' will
 To change the accounts that you switch to edit the following array in the extension bootstrap text:
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/84aa6c33-a7e3-43f7-940b-b1ae974fd692)
 
+# Financial Juice Econ Calendar and News Feed
+Starting with version 4.3.0 you will get Financial Juice news and calendar widgets by default.  You may turn this off by setting the relevant flags to false
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/451514b1-9095-4827-ac22-24716c66b3a3)
+
+![image](https://github.com/cargocultscience/topstepx/assets/28972498/9d5af1dc-7410-490d-bdb5-f26d1213399e)
+
 # Notes
 On some keyboards (MacBook) you may need to press "fn" to activate function keys which are required for keybinds that use function keys.
 
