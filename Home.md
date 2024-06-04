@@ -8,6 +8,7 @@ Hotkey support is currently implemented using Chrome extensions which allows the
 Alternatively, if you are interested in purchasing a StreamDeck you may consider using my affiliate links to support my work.
 
 <img src="https://github.com/cargocultscience/topstepx/assets/28972498/3d6b37c9-15d7-428f-be18-3d0f23e0bba5" width=25% height=25%>
+
 * [StreamDeck XL](https://amzn.to/3x3ShdS)
 * [StreamDeck MK2](https://amzn.to/4aSLjGm)
 * [StreamDeck Mini](https://amzn.to/3ReLQLY)
