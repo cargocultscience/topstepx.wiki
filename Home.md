@@ -5,6 +5,7 @@ Hotkey support is currently implemented using Chrome extensions which allows the
 
 ![image](https://github.com/cargocultscience/topstepx/assets/28972498/fcda4247-51ce-4dd5-95bc-8bef88c3734d)
 **If you find this work useful, please considering donating [paypal](https://paypal.me/ChrisBreen?country.x=US&locale.x=en_US) / [venmo](https://account.venmo.com/pay?recipients=chrisbreen&txn=pay) so I can buy more TSX combines!**
+
 Alternatively, if you are interested in purchasing a StreamDeck you may consider using my affiliate links to support my work.
 
 <img src="https://github.com/cargocultscience/topstepx/assets/28972498/3d6b37c9-15d7-428f-be18-3d0f23e0bba5" width=25% height=25%>
