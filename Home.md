@@ -10,3 +10,5 @@ Hotkey support is currently implemented using Chrome extensions which allows the
 | -------- | ------- | -------- | ------- |
 | [Page Manipulator](Hotkeys-Using-Page-Manipulator-Extension) Extension | Yes | Yes | Yes |
 | [(Deprecated) AutoControl](Using-Auto-Control-Extension-(Windows-Only)) Extension | Yes | No | No | 
+
+
