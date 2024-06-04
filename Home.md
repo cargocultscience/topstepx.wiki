@@ -9,9 +9,9 @@ Alternatively, if you are interested in purchasing a StreamDeck you may consider
 
 <img src="https://github.com/cargocultscience/topstepx/assets/28972498/3d6b37c9-15d7-428f-be18-3d0f23e0bba5" width=25% height=25%>
 
-* [StreamDeck XL](https://amzn.to/3x3ShdS)
-* [StreamDeck MK2](https://amzn.to/4aSLjGm)
-* [StreamDeck Mini](https://amzn.to/3ReLQLY)
+* [StreamDeck XL](https://amzn.to/3x3ShdS) 32 Keys
+* [StreamDeck MK2](https://amzn.to/4aSLjGm) 15 Keys
+* [StreamDeck Mini](https://amzn.to/3ReLQLY) 6 Keys
 
 | Version | Windows | OSX | Linux |
 | -------- | ------- | -------- | ------- |
