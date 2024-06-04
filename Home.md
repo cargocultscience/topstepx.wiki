@@ -7,7 +7,7 @@ Hotkey support is currently implemented using Chrome extensions which allows the
 **If you find this work useful, please considering donating [paypal](https://paypal.me/ChrisBreen?country.x=US&locale.x=en_US) / [venmo](https://account.venmo.com/pay?recipients=chrisbreen&txn=pay) so I can buy more TSX combines!**
 Alternatively, if you are interested in purchasing a StreamDeck you may consider using my affiliate links to support my work.
 
-[<img src="https://github.com/cargocultscience/topstepx/assets/28972498/3d6b37c9-15d7-428f-be18-3d0f23e0bba5" width=50% height=50%>
+[<img src="https://github.com/cargocultscience/topstepx/assets/28972498/3d6b37c9-15d7-428f-be18-3d0f23e0bba5" width=25% height=25%>
 StreamDeck XL](https://amzn.to/3x3ShdS)
 
 
