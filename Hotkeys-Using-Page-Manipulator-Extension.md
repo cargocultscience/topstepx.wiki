@@ -7,6 +7,7 @@ Alternatively, if you are interested in purchasing a StreamDeck to use with hotk
 * [StreamDeck MK2](https://amzn.to/4aSLjGm) 15 Keys
 * [StreamDeck MK2 Atomic Purple Limited Editio](https://amzn.to/3WpI0T5) 15 Keys 
 <img src="https://github.com/user-attachments/assets/3c3b6323-06dc-4cfb-b747-bbd9b610398a" width=25% height=25%>
+
 * [StreamDeck Mini](https://amzn.to/3ReLQLY) 6 Keys
 
 
