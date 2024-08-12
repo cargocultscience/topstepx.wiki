@@ -111,6 +111,8 @@ You may use your keyboard to execute any of the mapped shortcuts:
 | shift + alt + ctrl + l | change to account 9 |
 | shift + ctrl + alt + e | move stop to break even | 
 | shift + ctrl + alt + d | center the DOM on the Last Price | 
+| alt + ctrl + m | increase quantity |
+| alt + ctrl + n | decrease quantity |
 
 # Override Hotkey Definitions
 You may provide your own hotkey definitions by editing the code inside the Page Manipulator script:
